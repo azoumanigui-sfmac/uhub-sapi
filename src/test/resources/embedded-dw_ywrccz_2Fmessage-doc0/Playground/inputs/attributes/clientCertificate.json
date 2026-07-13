@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 70,
+  "criticalExtensionOIDs": [
+    "Pellentesque",
+    "convallis",
+    "justo"
+  ],
+  "extendedKeyUsage": [
+    "Nam",
+    "risus"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "mi"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Alonzo",
+      "type": 97
+    }
+  ],
+  "issuerDN": {
+    "commonName": "at",
+    "name": "Danny"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Alphonse"
+  },
+  "keyUsage": [
+    false,
+    false,
+    false
+  ],
+  "name": "Chas",
+  "nonCriticalExtensionOIDs": [
+    "a",
+    "Pellentesque",
+    "eget"
+  ],
+  "notAfter": "2025-08-02",
+  "notBefore": "2023-08-23",
+  "publicKey": {
+    "algorithm": "consectetur",
+    "modulus": 30,
+    "params": 92,
+    "publicKey": "venenatis"
+  },
+  "serialNumber": 48,
+  "serialNumberObject": {
+    "serialNumber": 61
+  },
+  "sigAlgName": "Nunc",
+  "sigAlgOID": "nunc",
+  "subjectAlternativeNames": [
+    {
+      "name": "Bruno",
+      "type": 3
+    }
+  ],
+  "subjectDN": {
+    "commonName": "venenatis",
+    "name": "Damion"
+  },
+  "subjectX500Principal": {
+    "name": "Alina"
+  },
+  "type": "risus",
+  "version": 36
+}

@@ -1,0 +1,74 @@
+{
+  "basicConstraints": 77,
+  "criticalExtensionOIDs": [
+    "lectus",
+    "erat",
+    "In"
+  ],
+  "extendedKeyUsage": [
+    "dolor",
+    "arcu"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "mi"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Carlton",
+      "type": 55
+    }
+  ],
+  "issuerDN": {
+    "commonName": "tempor",
+    "name": "Curtis"
+  },
+  "issuerUniqueID": [
+    true,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Alayna"
+  },
+  "keyUsage": [
+    true,
+    false,
+    false
+  ],
+  "name": "Cory",
+  "nonCriticalExtensionOIDs": [
+    "tempor",
+    "a"
+  ],
+  "notAfter": "2025-06-20",
+  "notBefore": "2025-06-23",
+  "publicKey": {
+    "algorithm": "sed",
+    "modulus": 45,
+    "params": 30,
+    "publicKey": "eros"
+  },
+  "serialNumber": 52,
+  "serialNumberObject": {
+    "serialNumber": 5
+  },
+  "sigAlgName": "In",
+  "sigAlgOID": "vitae",
+  "subjectAlternativeNames": [
+    {
+      "name": "Alec",
+      "type": 36
+    }
+  ],
+  "subjectDN": {
+    "commonName": "justo",
+    "name": "Carter"
+  },
+  "subjectX500Principal": {
+    "name": "Chet"
+  },
+  "type": "justo",
+  "version": 51
+}

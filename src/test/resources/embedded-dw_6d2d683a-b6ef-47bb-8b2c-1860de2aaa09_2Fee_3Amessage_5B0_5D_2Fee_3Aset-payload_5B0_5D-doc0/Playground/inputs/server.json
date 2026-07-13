@@ -1,0 +1,22 @@
+{
+  "env": {
+    "entry": "lorem"
+  },
+  "fileSeparator": "convallis",
+  "host": "Nunc",
+  "ip": "tempor",
+  "locale": "tempor",
+  "javaVendor": "pulvinar",
+  "javaVersion": "lorem",
+  "osArch": "sit",
+  "osName": "Alisa",
+  "osVersion": "sit",
+  "systemProperties": {
+    "entry": "semper"
+  },
+  "timeZone": "sit",
+  "tmpDir": "ipsum",
+  "userDir": "venenatis",
+  "userHome": "ipsum",
+  "userName": "Amalia"
+}

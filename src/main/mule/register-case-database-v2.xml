@@ -1,0 +1,69 @@
+<mule xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:http="http://www.mulesoft.org/schema/mule/http"
+	xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core"
+	xmlns:db="http://www.mulesoft.org/schema/mule/db" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+	http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd
+	http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd
+	http://www.mulesoft.org/schema/mule/db http://www.mulesoft.org/schema/mule/db/current/mule-db.xsd">
+  <flow name="register-case-databaseFlow-v2">
+    <http:listener doc:name="Listener" doc:id="dkcxxc" path="v1.4/cases" config-ref="HTTP_Listener_config_HLS">
+            <http:error-response statusCode="#[vars.statusCode]" reasonPhrase="#[vars.statusReason]"/>
+        </http:listener>
+    <logger doc:name="Start Log" doc:id="ywrccz" message="Registration process has started: #[payload]"/>
+        <ee:transform doc:name="HTTP Request to casePayload Variable" doc:id="kecgem" >
+            <ee:variables>
+                <ee:set-variable variableName="casePayload"><![CDATA[%dw 2.0
+output application/java
+var actiondate = now() as Date {format: "yyyy-MM-dd"}
+var owner = "Data Foundations"
+---
+  {
+      lastName: payload.lastName,
+      updateDate: actiondate,
+      dateOfBirth: payload.dateOfBirth as Date {format: "yyyy-MM-dd"},
+      source: payload.source,
+      nationalIDType: payload.nationalIDType,
+      address: {
+          streetAddress: payload.address.streetAddress,
+          city: payload.address.city,
+          state: payload.address.state,
+          postal: payload.address.postal,
+          country: payload.address.country
+      },
+      caseType: payload.caseType,
+      firstName: payload.firstName,
+      createBy: owner,
+      nationalID: payload.nationalID,
+      phone: payload.phone,
+      updateBy: owner,
+      state: payload.address.state,
+      postal: payload.address.postal,
+      email: payload.email,
+      createDate: actiondate
+  }]]></ee:set-variable>
+            </ee:variables>    
+        </ee:transform>
+    <db:insert doc:name="Insert in Case Oracle DB" doc:id="xhtnxe" config-ref="Docker_Oracle_Normal" autoGenerateKeys="true" queryTimeoutUnit="MINUTES">
+            <db:sql><![CDATA[INSERT INTO CASE_MASTER (  CASE_ID,       SOURCE,  CASE_TYPE,  FIRST_NAME,  LAST_NAME,  PHONE,  EMAIL,  DATE_OF_BIRTH,  NATIONAL_ID,  NATIONAL_ID_TYPE,  STREET_ADDRESS,  CITY,  STATE,  POSTAL,  COUNTRY,  CREATE_DATE,  UPDATE_DATE,  CREATE_BY,  UPDATE_BY) VALUES ( CASE_SEQ.NEXTVAL,  :source,  :caseType,  :firstName,  :lastName,  :phone,  :email,  :dateOfBirth,  :nationalID,  :nationalIDType,  :streetAddress,  :city,  :state,  :postal,  :country,  :createDate,  :updateDate,  :createBy,  :updateBy)]]></db:sql>
+            <db:input-parameters><![CDATA[#[vars.casePayload]]]></db:input-parameters>
+            <db:auto-generated-keys-column-names>
+                <db:auto-generated-keys-column-name value="CASE_ID"/>
+            </db:auto-generated-keys-column-names>                                
+        </db:insert>
+        <ee:transform doc:name="Prepare Response" doc:id="oqrghm" >
+            <ee:message >
+                <ee:set-payload doc:name="Set payload" doc:id="vaarhf" ><![CDATA[%dw 2.0
+		output application/json
+		---
+		{
+          "source": vars.casePayload.source,  
+          "caseID": payload.generatedKeys.CASE_ID as String
+		}]]></ee:set-payload>
+            </ee:message>
+            <ee:variables>
+        <ee:set-variable variableName="statusCode"><![CDATA[201]]></ee:set-variable>
+        <ee:set-variable variableName="statusReason"><![CDATA["Processed"]]></ee:set-variable>
+      </ee:variables>    
+        </ee:transform>
+        <logger doc:name="End Log" doc:id="ndsmem" message="#[`$(payload.source), Your Case has successfully been registered as Case # $(payload.caseID)`]"/></flow>
+</mule>

@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 89,
+  "criticalExtensionOIDs": [
+    "tincidunt",
+    "erat"
+  ],
+  "extendedKeyUsage": [
+    "In",
+    "arcu",
+    "erat"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "semper"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Adelaida",
+      "type": 88
+    }
+  ],
+  "issuerDN": {
+    "commonName": "ac",
+    "name": "Abby"
+  },
+  "issuerUniqueID": [
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Andra"
+  },
+  "keyUsage": [
+    false,
+    false,
+    false
+  ],
+  "name": "Aleta",
+  "nonCriticalExtensionOIDs": [
+    "tempor",
+    "eget",
+    "tempor"
+  ],
+  "notAfter": "2025-02-24",
+  "notBefore": "2025-11-07",
+  "publicKey": {
+    "algorithm": "dolor",
+    "modulus": 39,
+    "params": 6,
+    "publicKey": "Pellentesque"
+  },
+  "serialNumber": 23,
+  "serialNumberObject": {
+    "serialNumber": 85
+  },
+  "sigAlgName": "Fusce",
+  "sigAlgOID": "a",
+  "subjectAlternativeNames": [
+    {
+      "name": "Cornell",
+      "type": 43
+    }
+  ],
+  "subjectDN": {
+    "commonName": "arcu",
+    "name": "Albina"
+  },
+  "subjectX500Principal": {
+    "name": "Alaina"
+  },
+  "type": "erat",
+  "version": 39
+}

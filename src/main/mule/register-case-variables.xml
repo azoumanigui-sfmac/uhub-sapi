@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core" xmlns:http="http://www.mulesoft.org/schema/mule/http"
+	xmlns="http://www.mulesoft.org/schema/mule/core"
+	xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd
+http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd">
+	<flow name="register-case-variablesFlow-1.2" doc:id="68d289b1-193c-4102-a593-c84623014afc" >
+		<http:listener doc:name="Listener" doc:id="a8f61711-a67b-47f5-a034-750572543932" config-ref="HTTP_Listener_config_HLS" path="v1.2/cases"/>
+		<logger level="INFO" doc:name="Logger payload Phone" doc:id="54232b5a-6f4a-4164-89b5-8ddb954f9543" />
+		<ee:transform doc:name="Transform Message" doc:id="5f46e785-9540-499b-b462-1cefeee3bc5b" >
+			<ee:message >
+				<ee:set-payload ><![CDATA["success response"]]></ee:set-payload>
+			</ee:message>
+			<ee:variables >
+				<ee:set-variable variableName="statusCode" ><![CDATA[%dw 2.0
+output application/java
+---
+200]]></ee:set-variable>
+				<ee:set-variable variableName="httpreason" ><![CDATA[%dw 2.0
+output application/java
+---
+"Okie Dokie"]]></ee:set-variable>
+			</ee:variables>
+		</ee:transform>
+		<logger level="INFO" doc:name="Logger" doc:id="43e3c966-5f7f-4cd3-9e2d-9f7c45893e6d" message="temp"/>
+	</flow>
+</mule>

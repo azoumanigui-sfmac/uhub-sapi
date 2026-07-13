@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 91,
+  "criticalExtensionOIDs": [
+    "Nunc",
+    "erat"
+  ],
+  "extendedKeyUsage": [
+    "consectetur",
+    "a",
+    "erat"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "a"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Almeda",
+      "type": 27
+    }
+  ],
+  "issuerDN": {
+    "commonName": "lectus",
+    "name": "Aja"
+  },
+  "issuerUniqueID": [
+    false,
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Chase"
+  },
+  "keyUsage": [
+    true,
+    true,
+    true
+  ],
+  "name": "Chang",
+  "nonCriticalExtensionOIDs": [
+    "justo",
+    "erat"
+  ],
+  "notAfter": "2023-07-04",
+  "notBefore": "2024-08-15",
+  "publicKey": {
+    "algorithm": "nunc",
+    "modulus": 92,
+    "params": 68,
+    "publicKey": "Lorem"
+  },
+  "serialNumber": 56,
+  "serialNumberObject": {
+    "serialNumber": 89
+  },
+  "sigAlgName": "nibh",
+  "sigAlgOID": "viverra",
+  "subjectAlternativeNames": [
+    {
+      "name": "Clayton",
+      "type": 78
+    }
+  ],
+  "subjectDN": {
+    "commonName": "venenatis",
+    "name": "Alethia"
+  },
+  "subjectX500Principal": {
+    "name": "Amina"
+  },
+  "type": "consectetur",
+  "version": 44
+}

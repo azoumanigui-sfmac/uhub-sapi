@@ -1,0 +1,29 @@
+{
+  "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Fusce at arcu lectus. Nam lorem nibh pretium a nisi a viverra consectetur dui. In ac tincidunt libero. Pellentesque pulvinar justo vitae molestie tempor nunc risus faucibus ipsum semper",
+  "detailedDescription": "lorem",
+  "failingComponent": "nisi",
+  "errorType": {
+    "identifier": "ac",
+    "namespace": "Chauncey"
+  },
+  "cause": {
+    "message": "justo",
+    "class": "molestie"
+  },
+  "errorMessage": {},
+  "childErrors": [
+    {
+      "description": "Lorem ipsum",
+      "detailedDescription": "dictum",
+      "failingComponent": "justo",
+      "errorType": {
+        "identifier": "pretium",
+        "namespace": "Clayton"
+      },
+      "cause": {
+        "message": "elit",
+        "class": "viverra"
+      }
+    }
+  ]
+}

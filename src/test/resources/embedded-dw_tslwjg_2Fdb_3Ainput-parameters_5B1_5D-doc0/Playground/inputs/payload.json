@@ -1,0 +1,20 @@
+[
+  {
+    "source": "dui",
+    "caseType": "consectetur",
+    "firstName": "Alfonzo",
+    "lastName": "Alibone",
+    "phone": "708-250-9110",
+    "email": "Dallas.Alkin@gmail.com",
+    "dateOfBirth": "lorem",
+    "nationalID": "In",
+    "nationalIDType": "a",
+    "address": {
+      "streetAddress": "nunc",
+      "city": "Manchester",
+      "state": "lectus",
+      "postal": "molestie",
+      "country": "Mexico"
+    }
+  }
+]

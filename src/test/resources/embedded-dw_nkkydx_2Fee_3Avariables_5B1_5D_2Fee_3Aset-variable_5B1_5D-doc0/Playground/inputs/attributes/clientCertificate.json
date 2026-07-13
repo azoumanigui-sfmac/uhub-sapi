@@ -1,0 +1,72 @@
+{
+  "basicConstraints": 81,
+  "criticalExtensionOIDs": [
+    "adipiscing",
+    "lorem"
+  ],
+  "extendedKeyUsage": [
+    "elit",
+    "sodales"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "semper"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Danny",
+      "type": 2
+    }
+  ],
+  "issuerDN": {
+    "commonName": "sodales",
+    "name": "Chas"
+  },
+  "issuerUniqueID": [
+    true,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Adriane"
+  },
+  "keyUsage": [
+    false,
+    false
+  ],
+  "name": "Clement",
+  "nonCriticalExtensionOIDs": [
+    "consectetur",
+    "nisi"
+  ],
+  "notAfter": "2026-05-23",
+  "notBefore": "2025-04-14",
+  "publicKey": {
+    "algorithm": "consectetur",
+    "modulus": 28,
+    "params": 71,
+    "publicKey": "consectetur"
+  },
+  "serialNumber": 78,
+  "serialNumberObject": {
+    "serialNumber": 32
+  },
+  "sigAlgName": "vitae",
+  "sigAlgOID": "lectus",
+  "subjectAlternativeNames": [
+    {
+      "name": "Alecia",
+      "type": 51
+    }
+  ],
+  "subjectDN": {
+    "commonName": "at",
+    "name": "Carmen"
+  },
+  "subjectX500Principal": {
+    "name": "Abbey"
+  },
+  "type": "nunc",
+  "version": 17
+}

@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 29,
+  "criticalExtensionOIDs": [
+    "ac",
+    "molestie",
+    "pulvinar"
+  ],
+  "extendedKeyUsage": [
+    "Fusce",
+    "libero"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "nunc"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Clayton",
+      "type": 1
+    }
+  ],
+  "issuerDN": {
+    "commonName": "nisi",
+    "name": "Ammie"
+  },
+  "issuerUniqueID": [
+    false,
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Burton"
+  },
+  "keyUsage": [
+    true,
+    true
+  ],
+  "name": "Almeta",
+  "nonCriticalExtensionOIDs": [
+    "arcu",
+    "justo",
+    "eros"
+  ],
+  "notAfter": "2024-09-14",
+  "notBefore": "2023-10-25",
+  "publicKey": {
+    "algorithm": "Lorem",
+    "modulus": 55,
+    "params": 7,
+    "publicKey": "sit"
+  },
+  "serialNumber": 82,
+  "serialNumberObject": {
+    "serialNumber": 30
+  },
+  "sigAlgName": "Fusce",
+  "sigAlgOID": "lorem",
+  "subjectAlternativeNames": [
+    {
+      "name": "Alaine",
+      "type": 1
+    }
+  ],
+  "subjectDN": {
+    "commonName": "a",
+    "name": "Adam"
+  },
+  "subjectX500Principal": {
+    "name": "Bryce"
+  },
+  "type": "ac",
+  "version": 77
+}

@@ -1,0 +1,74 @@
+{
+  "basicConstraints": 70,
+  "criticalExtensionOIDs": [
+    "erat",
+    "Lorem"
+  ],
+  "extendedKeyUsage": [
+    "vitae",
+    "nunc",
+    "felis"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "sed"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Chong",
+      "type": 40
+    }
+  ],
+  "issuerDN": {
+    "commonName": "adipiscing",
+    "name": "Charlie"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Coy"
+  },
+  "keyUsage": [
+    true,
+    false
+  ],
+  "name": "Adan",
+  "nonCriticalExtensionOIDs": [
+    "sodales",
+    "amet",
+    "sit"
+  ],
+  "notAfter": "2023-04-28",
+  "notBefore": "2022-07-21",
+  "publicKey": {
+    "algorithm": "tincidunt",
+    "modulus": 84,
+    "params": 36,
+    "publicKey": "nibh"
+  },
+  "serialNumber": 17,
+  "serialNumberObject": {
+    "serialNumber": 43
+  },
+  "sigAlgName": "tincidunt",
+  "sigAlgOID": "consectetur",
+  "subjectAlternativeNames": [
+    {
+      "name": "Aleshia",
+      "type": 48
+    }
+  ],
+  "subjectDN": {
+    "commonName": "consectetur",
+    "name": "Akilah"
+  },
+  "subjectX500Principal": {
+    "name": "Alejandrina"
+  },
+  "type": "ipsum",
+  "version": 92
+}

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:db="http://www.mulesoft.org/schema/mule/db" xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core"
+	xmlns:http="http://www.mulesoft.org/schema/mule/http"
+	xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd
+http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd
+http://www.mulesoft.org/schema/mule/db http://www.mulesoft.org/schema/mule/db/current/mule-db.xsd">
+	<flow name="register-case-databaseFlow" doc:id="55bb5f29-e94e-4240-a979-cb40d4dd2aeb" doc:description="Handles case registration by inserting patient and case data into the Oracle database via v1.3/cases.">
+		<http:listener doc:name="Listener" doc:id="b373c0a8-5e44-488e-99ba-16414d5b8a12" config-ref="HTTP_Listener_config_HLS" path="v1.3/cases" doc:description="Listens for POST requests on v1.3/cases to initiate a new COVID case registration.">
+			<http:response statusCode="#[vars.statusCode]" reasonPhrase="#[vars.statusReason]"/>
+			<http:error-response statusCode="#[vars.statusCode]" reasonPhrase="#[vars.statusReason]"/>		
+		</http:listener>
+		<logger level="INFO" doc:name="Start Log" doc:id="df1e4703-c37b-44a7-8c11-a10dc424d030" message="Registration process has started: #[payload]" doc:description="Logs the incoming request payload at the start of the case registration process."/>
+		<ee:transform doc:name="Prepare Payload" doc:id="6d2d683a-b6ef-47bb-8b2c-1860de2aaa09" doc:description="Maps incoming request payload to database insert format, setting current date and Data Foundations as owner.">
+			<ee:message doc:description="Defines the output message payload mapped to Java format for database insertion.">
+				<ee:set-payload doc:description="Transforms request fields to flat database structure with current date and owner metadata."><![CDATA[%dw 2.0
+output application/java
+var actiondate = now() as Date {format: "yyyy-MM-dd"}
+var owner = "Data Foundations"
+---
+{
+	lastName: payload.lastName,
+	country: payload.address.country,
+	updateDate: actiondate,
+	city: payload.address.city,
+	dateOfBirth: payload.dateOfBirth as Date {format: "yyyy-MM-dd"},
+	source: payload.source,
+	nationalIDType: payload.nationalIDType,
+	address: {
+		streetAddress: payload.address.streetAddress,
+		city: payload.address.city,
+		state: payload.address.state,
+		postal: payload.address.postal,
+		country: payload.address.country
+	},
+	caseType: payload.caseType,
+	firstName: payload.firstName,
+	createBy: owner,
+	nationalID: payload.nationalID,
+	phone: payload.phone,
+	streetAddress: payload.address.streetAddress,
+	updateBy: owner,
+	state: payload.address.state,
+	postal: payload.address.postal,
+	email: payload.email,
+	createDate: actiondate
+}]]></ee:set-payload>
+			</ee:message>
+			<ee:variables>
+                <ee:set-variable variableName="casePayload"><![CDATA[%dw 2.0
+output application/java
+var actiondate = now() as Date {format: "yyyy-MM-dd"}
+var owner = "Data Foundations"
+---
+{
+	lastName: payload.lastName,
+	country: payload.address.country,
+	updateDate: actiondate,
+	city: payload.address.city,
+	dateOfBirth: payload.dateOfBirth as Date {format: "yyyy-MM-dd"},
+	source: payload.source,
+	nationalIDType: payload.nationalIDType,
+	address: {
+		streetAddress: payload.address.streetAddress,
+		city: payload.address.city,
+		state: payload.address.state,
+		postal: payload.address.postal,
+		country: payload.address.country
+	},
+	caseType: payload.caseType,
+	firstName: payload.firstName,
+	createBy: owner,
+	nationalID: payload.nationalID,
+	phone: payload.phone,
+	streetAddress: payload.address.streetAddress,
+	updateBy: owner,
+	state: payload.address.state,
+	postal: payload.address.postal,
+	email: payload.email,
+	createDate: actiondate
+}]]></ee:set-variable>
+            </ee:variables>		
+		</ee:transform>
+		<db:insert doc:name="Insert Case Master" doc:id="0b086fe0-2059-48bf-aa17-f2388176a99d" config-ref="Docker_Oracle_Normal" doc:description="Inserts a new case record into CASE_MASTER table using CASE_SEQ.NEXTVAL for the primary key.">
+			<db:sql ><![CDATA[INSERT INTO CASE_MASTER (
+  CASE_ID, 
+    
+  SOURCE,
+
+  CASE_TYPE,
+
+  FIRST_NAME,
+
+  LAST_NAME,
+
+  PHONE,
+
+  EMAIL,
+
+  DATE_OF_BIRTH,
+
+  NATIONAL_ID,
+
+  NATIONAL_ID_TYPE,
+
+  STREET_ADDRESS,
+
+  CITY,
+
+  STATE,
+
+  POSTAL,
+
+  COUNTRY,
+
+  CREATE_DATE,
+
+  UPDATE_DATE,
+
+  CREATE_BY,
+
+  UPDATE_BY
+
+) VALUES (
+
+ CASE_SEQ.NEXTVAL,
+
+  :source,
+
+  :caseType,
+
+  :firstName,
+
+  :lastName,
+
+  :phone,
+
+  :email,
+
+  :dateOfBirth,
+
+  :nationalID,
+
+  :nationalIDType,
+
+  :streetAddress,
+
+  :city,
+
+  :state,
+
+  :postal,
+
+  :country,
+
+  :createDate,
+
+  :updateDate,
+
+  :createBy,
+
+  :updateBy
+
+)
+]]></db:sql>
+			<db:input-parameters><![CDATA[#[ vars.casePayload
+]]]></db:input-parameters>								
+		</db:insert>
+		<db:select doc:name="Select CASE_ID" doc:id="tslwjg" config-ref="Docker_Oracle_Normal" doc:description="Queries CASE_MASTER to retrieve the latest case ID for the registered national ID.">
+			<db:sql><![CDATA[SELECT max(CASE_ID) AS case_id FROM CASE_MASTER WHERE NATIONAL_ID = :nationalID]]></db:sql>
+		<db:input-parameters><![CDATA[#[{
+  nationalID: vars.casePayload.nationalID
+}]]]></db:input-parameters>	
+		</db:select>
+		<ee:transform doc:name="Prepare Response" doc:id="mcwfmo" >
+			<ee:message >
+				<ee:set-payload doc:name="Set payload" doc:id="plsyrb" ><![CDATA[%dw 2.0
+		output application/json
+		---
+		{
+            "caseID": payload[0].CASE_ID
+		}]]></ee:set-payload>
+			</ee:message>
+			<ee:variables>
+				<ee:set-variable variableName="statusCode"><![CDATA[201
+]]></ee:set-variable>
+				<ee:set-variable variableName="statusReason"><![CDATA[ "Createeeed"]]></ee:set-variable>
+			</ee:variables>	
+		</ee:transform>
+		<logger level="INFO" doc:name="End Log" doc:id="b72740d8-9a69-4e29-9d6a-741a4e016b8d" doc:description="Logs the response payload after case registration has been completed successfully." message='#[`Your Case has successfully been registered as Case # $(payload.caseID)`]'/>
+	</flow>
+</mule>

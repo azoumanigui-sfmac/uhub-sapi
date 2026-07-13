@@ -1,0 +1,76 @@
+{
+  "basicConstraints": 57,
+  "criticalExtensionOIDs": [
+    "erat",
+    "eget",
+    "erat"
+  ],
+  "extendedKeyUsage": [
+    "convallis",
+    "faucibus",
+    "semper"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "a"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Aileen",
+      "type": 67
+    }
+  ],
+  "issuerDN": {
+    "commonName": "ac",
+    "name": "Claudio"
+  },
+  "issuerUniqueID": [
+    false,
+    true,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Chong"
+  },
+  "keyUsage": [
+    false,
+    true
+  ],
+  "name": "Anamaria",
+  "nonCriticalExtensionOIDs": [
+    "a",
+    "lectus",
+    "ac"
+  ],
+  "notAfter": "2026-02-11",
+  "notBefore": "2024-10-30",
+  "publicKey": {
+    "algorithm": "amet",
+    "modulus": 34,
+    "params": 15,
+    "publicKey": "nisi"
+  },
+  "serialNumber": 72,
+  "serialNumberObject": {
+    "serialNumber": 74
+  },
+  "sigAlgName": "pretium",
+  "sigAlgOID": "ac",
+  "subjectAlternativeNames": [
+    {
+      "name": "Aleida",
+      "type": 13
+    }
+  ],
+  "subjectDN": {
+    "commonName": "Nam",
+    "name": "Carlton"
+  },
+  "subjectX500Principal": {
+    "name": "Clint"
+  },
+  "type": "venenatis",
+  "version": 38
+}

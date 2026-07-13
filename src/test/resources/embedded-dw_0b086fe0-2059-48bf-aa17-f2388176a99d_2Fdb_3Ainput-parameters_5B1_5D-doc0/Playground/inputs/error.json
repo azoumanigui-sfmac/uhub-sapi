@@ -1,0 +1,29 @@
+{
+  "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Fusce at arcu lectus. Nam lorem nibh",
+  "detailedDescription": "Nam",
+  "failingComponent": "molestie",
+  "errorType": {
+    "identifier": "pretium",
+    "namespace": "Casey"
+  },
+  "cause": {
+    "message": "risus",
+    "class": "erat"
+  },
+  "errorMessage": {},
+  "childErrors": [
+    {
+      "description": "Lorem ipsum dolor sit amet consectetur adipiscing",
+      "detailedDescription": "pulvinar",
+      "failingComponent": "pulvinar",
+      "errorType": {
+        "identifier": "risus",
+        "namespace": "Alethia"
+      },
+      "cause": {
+        "message": "Nunc",
+        "class": "nibh"
+      }
+    }
+  ]
+}

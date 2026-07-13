@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 23,
+  "criticalExtensionOIDs": [
+    "pulvinar",
+    "ut",
+    "amet"
+  ],
+  "extendedKeyUsage": [
+    "sodales",
+    "Nunc",
+    "eget"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "tempor"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Dallas",
+      "type": 42
+    }
+  ],
+  "issuerDN": {
+    "commonName": "at",
+    "name": "Alyce"
+  },
+  "issuerUniqueID": [
+    true,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Amalia"
+  },
+  "keyUsage": [
+    true,
+    true
+  ],
+  "name": "Claude",
+  "nonCriticalExtensionOIDs": [
+    "arcu",
+    "erat",
+    "a"
+  ],
+  "notAfter": "2023-09-23",
+  "notBefore": "2026-03-07",
+  "publicKey": {
+    "algorithm": "Nam",
+    "modulus": 94,
+    "params": 47,
+    "publicKey": "aliquam"
+  },
+  "serialNumber": 70,
+  "serialNumberObject": {
+    "serialNumber": 79
+  },
+  "sigAlgName": "sodales",
+  "sigAlgOID": "dolor",
+  "subjectAlternativeNames": [
+    {
+      "name": "Adolfo",
+      "type": 63
+    }
+  ],
+  "subjectDN": {
+    "commonName": "erat",
+    "name": "Clyde"
+  },
+  "subjectX500Principal": {
+    "name": "Chas"
+  },
+  "type": "lorem",
+  "version": 70
+}

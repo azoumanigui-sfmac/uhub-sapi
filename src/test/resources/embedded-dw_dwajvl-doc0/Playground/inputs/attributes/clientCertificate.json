@@ -1,0 +1,73 @@
+{
+  "basicConstraints": 79,
+  "criticalExtensionOIDs": [
+    "elit",
+    "Nam",
+    "vitae"
+  ],
+  "extendedKeyUsage": [
+    "pulvinar",
+    "viverra"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "Fusce"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Adina",
+      "type": 98
+    }
+  ],
+  "issuerDN": {
+    "commonName": "a",
+    "name": "Bryant"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Bruno"
+  },
+  "keyUsage": [
+    false,
+    false
+  ],
+  "name": "Allison",
+  "nonCriticalExtensionOIDs": [
+    "a",
+    "pretium"
+  ],
+  "notAfter": "2023-06-11",
+  "notBefore": "2026-01-09",
+  "publicKey": {
+    "algorithm": "adipiscing",
+    "modulus": 69,
+    "params": 49,
+    "publicKey": "dolor"
+  },
+  "serialNumber": 53,
+  "serialNumberObject": {
+    "serialNumber": 44
+  },
+  "sigAlgName": "nibh",
+  "sigAlgOID": "mi",
+  "subjectAlternativeNames": [
+    {
+      "name": "Chas",
+      "type": 30
+    }
+  ],
+  "subjectDN": {
+    "commonName": "Aliquam",
+    "name": "Analisa"
+  },
+  "subjectX500Principal": {
+    "name": "Cleveland"
+  },
+  "type": "Pellentesque",
+  "version": 71
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RegisterCaseCanonical",
+  "type": "object",
+  "properties": {
+    "lastName":       { "type": "string" },
+    "country":        { "type": "string" },
+    "updateDate": {
+      "type": "string",
+      "format": "date",
+      "description": "ISO date (yyyy-MM-dd) — binds natively to an Oracle DATE column.",
+      "examples": ["2026-06-25"]
+    },
+    "city":           { "type": "string" },
+    "dateOfBirth": {
+      "type": "string",
+      "format": "date",
+      "description": "ISO date (yyyy-MM-dd) — binds natively to an Oracle DATE column.",
+      "examples": ["1990-04-23"]
+    },
+    "source":         { "type": "string" },
+    "nationalIDType": { "type": "string" },
+    "address": {
+      "type": "object",
+      "properties": {
+        "streetAddress": { "type": "string" },
+        "city":          { "type": "string" },
+        "state":         { "type": "string" },
+        "postal":        { "type": "string" },
+        "country":       { "type": "string" }
+      }
+    },
+    "caseType":       { "type": "string" },
+    "firstName":      { "type": "string" },
+    "createBy":       { "type": "string" },
+    "nationalID":     { "type": "string" },
+    "phone":          { "type": "string" },
+    "streetAddress":  { "type": "string" },
+    "updateBy":       { "type": "string" },
+    "state":          { "type": "string" },
+    "postal":         { "type": "string" },
+    "email":          { "type": "string" },
+    "createDate": {
+      "type": "string",
+      "format": "date",
+      "description": "ISO date (yyyy-MM-dd) — binds natively to an Oracle DATE column.",
+      "examples": ["2026-06-25"]
+    }
+  }
+}

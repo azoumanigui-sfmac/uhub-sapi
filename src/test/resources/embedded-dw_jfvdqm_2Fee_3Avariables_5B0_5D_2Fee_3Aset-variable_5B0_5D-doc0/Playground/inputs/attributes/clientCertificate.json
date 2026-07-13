@@ -1,0 +1,73 @@
+{
+  "basicConstraints": 21,
+  "criticalExtensionOIDs": [
+    "dui",
+    "elit"
+  ],
+  "extendedKeyUsage": [
+    "amet",
+    "eget",
+    "faucibus"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "convallis"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Clint",
+      "type": 67
+    }
+  ],
+  "issuerDN": {
+    "commonName": "consectetur",
+    "name": "Christopher"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Alida"
+  },
+  "keyUsage": [
+    false,
+    true
+  ],
+  "name": "Aiko",
+  "nonCriticalExtensionOIDs": [
+    "libero",
+    "justo"
+  ],
+  "notAfter": "2024-10-31",
+  "notBefore": "2024-05-31",
+  "publicKey": {
+    "algorithm": "a",
+    "modulus": 95,
+    "params": 27,
+    "publicKey": "lectus"
+  },
+  "serialNumber": 42,
+  "serialNumberObject": {
+    "serialNumber": 13
+  },
+  "sigAlgName": "nunc",
+  "sigAlgOID": "dui",
+  "subjectAlternativeNames": [
+    {
+      "name": "Cruz",
+      "type": 44
+    }
+  ],
+  "subjectDN": {
+    "commonName": "tempor",
+    "name": "Alysa"
+  },
+  "subjectX500Principal": {
+    "name": "Amelia"
+  },
+  "type": "eget",
+  "version": 3
+}

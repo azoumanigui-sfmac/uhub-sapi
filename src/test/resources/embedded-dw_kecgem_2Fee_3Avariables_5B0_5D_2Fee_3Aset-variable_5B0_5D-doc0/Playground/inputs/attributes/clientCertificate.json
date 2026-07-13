@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 23,
+  "criticalExtensionOIDs": [
+    "tincidunt",
+    "nibh",
+    "ut"
+  ],
+  "extendedKeyUsage": [
+    "a",
+    "mi",
+    "Fusce"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "ipsum"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Anabel",
+      "type": 60
+    }
+  ],
+  "issuerDN": {
+    "commonName": "tempor",
+    "name": "Agatha"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Clyde"
+  },
+  "keyUsage": [
+    true,
+    false
+  ],
+  "name": "Chance",
+  "nonCriticalExtensionOIDs": [
+    "risus",
+    "a",
+    "dictum"
+  ],
+  "notAfter": "2024-06-04",
+  "notBefore": "2022-07-15",
+  "publicKey": {
+    "algorithm": "dui",
+    "modulus": 70,
+    "params": 94,
+    "publicKey": "semper"
+  },
+  "serialNumber": 69,
+  "serialNumberObject": {
+    "serialNumber": 75
+  },
+  "sigAlgName": "Nunc",
+  "sigAlgOID": "libero",
+  "subjectAlternativeNames": [
+    {
+      "name": "Aleen",
+      "type": 77
+    }
+  ],
+  "subjectDN": {
+    "commonName": "amet",
+    "name": "Christoper"
+  },
+  "subjectX500Principal": {
+    "name": "Abraham"
+  },
+  "type": "pulvinar",
+  "version": 52
+}

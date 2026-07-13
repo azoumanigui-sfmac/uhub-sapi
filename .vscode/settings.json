@@ -1,0 +1,10 @@
+{
+    "files.exclude": {
+        "target": true,
+        ".mule": true,
+        ".classpath": true,
+        ".project": true
+    },
+    "analyticsdx-vscode-core.CLI.checkForPlugin": false,
+    "java.compile.nullAnalysis.mode": "automatic"
+  }

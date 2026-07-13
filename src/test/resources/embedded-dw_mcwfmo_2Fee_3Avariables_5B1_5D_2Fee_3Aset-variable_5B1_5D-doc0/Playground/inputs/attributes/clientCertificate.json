@@ -1,0 +1,76 @@
+{
+  "basicConstraints": 18,
+  "criticalExtensionOIDs": [
+    "a",
+    "felis",
+    "molestie"
+  ],
+  "extendedKeyUsage": [
+    "tempor",
+    "ipsum",
+    "eros"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "Nunc"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Carey",
+      "type": 25
+    }
+  ],
+  "issuerDN": {
+    "commonName": "amet",
+    "name": "Allene"
+  },
+  "issuerUniqueID": [
+    false,
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Calvin"
+  },
+  "keyUsage": [
+    true,
+    false
+  ],
+  "name": "Buford",
+  "nonCriticalExtensionOIDs": [
+    "consectetur",
+    "risus",
+    "Nunc"
+  ],
+  "notAfter": "2021-12-23",
+  "notBefore": "2023-04-24",
+  "publicKey": {
+    "algorithm": "vitae",
+    "modulus": 32,
+    "params": 79,
+    "publicKey": "tempor"
+  },
+  "serialNumber": 59,
+  "serialNumberObject": {
+    "serialNumber": 71
+  },
+  "sigAlgName": "at",
+  "sigAlgOID": "adipiscing",
+  "subjectAlternativeNames": [
+    {
+      "name": "Clay",
+      "type": 91
+    }
+  ],
+  "subjectDN": {
+    "commonName": "sodales",
+    "name": "Darell"
+  },
+  "subjectX500Principal": {
+    "name": "Adaline"
+  },
+  "type": "Aliquam",
+  "version": 69
+}

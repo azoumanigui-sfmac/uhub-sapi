@@ -1,0 +1,10 @@
+{
+  "sampleData": {
+    "a07c4e55-baed-4580-920a-e97446f9319d": {
+      "payload": "sample_data/covidcase.xml"
+    },
+    "6d2d683a-b6ef-47bb-8b2c-1860de2aaa09": {
+      "payload": "sample_data/json.json"
+    }
+  }
+}

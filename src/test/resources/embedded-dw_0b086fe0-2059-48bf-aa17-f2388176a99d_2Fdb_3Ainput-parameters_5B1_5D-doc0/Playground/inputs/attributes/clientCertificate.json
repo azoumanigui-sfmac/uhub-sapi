@@ -1,0 +1,74 @@
+{
+  "basicConstraints": 99,
+  "criticalExtensionOIDs": [
+    "viverra",
+    "arcu"
+  ],
+  "extendedKeyUsage": [
+    "vitae",
+    "pulvinar"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "mi"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Albertine",
+      "type": 11
+    }
+  ],
+  "issuerDN": {
+    "commonName": "sodales",
+    "name": "Alethia"
+  },
+  "issuerUniqueID": [
+    true,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Carson"
+  },
+  "keyUsage": [
+    false,
+    true,
+    true
+  ],
+  "name": "Alexia",
+  "nonCriticalExtensionOIDs": [
+    "a",
+    "pulvinar",
+    "adipiscing"
+  ],
+  "notAfter": "2021-11-04",
+  "notBefore": "2024-06-15",
+  "publicKey": {
+    "algorithm": "risus",
+    "modulus": 20,
+    "params": 74,
+    "publicKey": "felis"
+  },
+  "serialNumber": 45,
+  "serialNumberObject": {
+    "serialNumber": 12
+  },
+  "sigAlgName": "faucibus",
+  "sigAlgOID": "Aliquam",
+  "subjectAlternativeNames": [
+    {
+      "name": "Abe",
+      "type": 11
+    }
+  ],
+  "subjectDN": {
+    "commonName": "vitae",
+    "name": "Alise"
+  },
+  "subjectX500Principal": {
+    "name": "Conrad"
+  },
+  "type": "ac",
+  "version": 23
+}

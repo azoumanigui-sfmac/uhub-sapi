@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 85,
+  "criticalExtensionOIDs": [
+    "eget",
+    "ipsum"
+  ],
+  "extendedKeyUsage": [
+    "adipiscing",
+    "consectetur"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "consectetur"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Clifford",
+      "type": 14
+    }
+  ],
+  "issuerDN": {
+    "commonName": "consectetur",
+    "name": "Adrianna"
+  },
+  "issuerUniqueID": [
+    false,
+    true,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Alec"
+  },
+  "keyUsage": [
+    false,
+    true,
+    false
+  ],
+  "name": "Alishia",
+  "nonCriticalExtensionOIDs": [
+    "In",
+    "aliquam",
+    "Fusce"
+  ],
+  "notAfter": "2023-06-06",
+  "notBefore": "2025-08-20",
+  "publicKey": {
+    "algorithm": "molestie",
+    "modulus": 71,
+    "params": 60,
+    "publicKey": "vitae"
+  },
+  "serialNumber": 76,
+  "serialNumberObject": {
+    "serialNumber": 1
+  },
+  "sigAlgName": "dolor",
+  "sigAlgOID": "faucibus",
+  "subjectAlternativeNames": [
+    {
+      "name": "Alethia",
+      "type": 52
+    }
+  ],
+  "subjectDN": {
+    "commonName": "ut",
+    "name": "Alberto"
+  },
+  "subjectX500Principal": {
+    "name": "Alden"
+  },
+  "type": "erat",
+  "version": 25
+}

@@ -1,0 +1,22 @@
+{
+  "env": {
+    "entry": "ipsum"
+  },
+  "fileSeparator": "lectus",
+  "host": "semper",
+  "ip": "amet",
+  "locale": "risus",
+  "javaVendor": "pulvinar",
+  "javaVersion": "dolor",
+  "osArch": "a",
+  "osName": "Alla",
+  "osVersion": "Lorem",
+  "systemProperties": {
+    "entry": "semper"
+  },
+  "timeZone": "consectetur",
+  "tmpDir": "Nam",
+  "userDir": "dolor",
+  "userHome": "molestie",
+  "userName": "Alene"
+}

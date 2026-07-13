@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:http="http://www.mulesoft.org/schema/mule/http" xmlns="http://www.mulesoft.org/schema/mule/core"
+	xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd">
+	<flow name="get-cases-by-national-idFlow" doc:id="468ed7ee-9c18-455f-b080-c3699dcbfece" doc:description="Handles GET requests to retrieve COVID cases associated with a specific national ID.">
+		<http:listener doc:name="Listener" doc:id="ec44d68d-d928-4db2-a854-f7d916494295" config-ref="HTTP_Listener_config_HLS" path="v1/cases/{nationalId}" allowedMethods="GET" doc:description="Listens for GET requests on v1/cases/{nationalId} to retrieve cases by national ID."/>
+		<logger level="INFO" doc:name="Logger" doc:id="1f18daa9-0d6c-4793-98f6-51406ac616e9" message="#[attributes.uriParams.nationalId]" doc:description="Logs the national ID URI parameter extracted from the incoming request."/>
+	</flow>
+</mule>

@@ -1,0 +1,29 @@
+{
+  "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Fusce at arcu lectus. Nam lorem nibh pretium a nisi a viverra consectetur dui. In ac tincidunt libero. Pellentesque pulvinar justo vitae molestie tempor nunc risus faucibus ipsum semper",
+  "detailedDescription": "dolor",
+  "failingComponent": "dolor",
+  "errorType": {
+    "identifier": "tempor",
+    "namespace": "Carrol"
+  },
+  "cause": {
+    "message": "elit",
+    "class": "consectetur"
+  },
+  "errorMessage": {},
+  "childErrors": [
+    {
+      "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Fusce at arcu lectus. Nam lorem nibh pretium a nisi a viverra consectetur dui. In ac tincidunt libero. Pellentesque pulvinar justo vitae molestie tempor nunc",
+      "detailedDescription": "faucibus",
+      "failingComponent": "Nam",
+      "errorType": {
+        "identifier": "nunc",
+        "namespace": "Anastasia"
+      },
+      "cause": {
+        "message": "Pellentesque",
+        "class": "mi"
+      }
+    }
+  ]
+}

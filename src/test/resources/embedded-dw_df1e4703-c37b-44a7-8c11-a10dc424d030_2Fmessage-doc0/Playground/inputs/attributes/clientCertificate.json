@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 89,
+  "criticalExtensionOIDs": [
+    "viverra",
+    "viverra"
+  ],
+  "extendedKeyUsage": [
+    "sodales",
+    "at"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "erat"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Alycia",
+      "type": 46
+    }
+  ],
+  "issuerDN": {
+    "commonName": "libero",
+    "name": "Allena"
+  },
+  "issuerUniqueID": [
+    false,
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Amparo"
+  },
+  "keyUsage": [
+    false,
+    false,
+    false
+  ],
+  "name": "Cary",
+  "nonCriticalExtensionOIDs": [
+    "lectus",
+    "molestie",
+    "tempor"
+  ],
+  "notAfter": "2023-07-10",
+  "notBefore": "2023-12-06",
+  "publicKey": {
+    "algorithm": "dolor",
+    "modulus": 41,
+    "params": 73,
+    "publicKey": "lorem"
+  },
+  "serialNumber": 23,
+  "serialNumberObject": {
+    "serialNumber": 90
+  },
+  "sigAlgName": "ac",
+  "sigAlgOID": "nunc",
+  "subjectAlternativeNames": [
+    {
+      "name": "Coleman",
+      "type": 60
+    }
+  ],
+  "subjectDN": {
+    "commonName": "at",
+    "name": "Alberto"
+  },
+  "subjectX500Principal": {
+    "name": "Alise"
+  },
+  "type": "convallis",
+  "version": 48
+}

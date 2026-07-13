@@ -1,0 +1,22 @@
+<mule xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:db="http://www.mulesoft.org/schema/mule/db" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:http="http://www.mulesoft.org/schema/mule/http" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd http://www.mulesoft.org/schema/mule/db http://www.mulesoft.org/schema/mule/db/current/mule-db.xsd">
+    <http:listener-config doc:name="HTTP Listener config" name="HTTP_Listener_config_HLS" basePath="health" doc:description="Configures the HTTP listener on host 0.0.0.0, port 8081, with base path health.">
+        <http:listener-connection host="0.0.0.0" port="8081" doc:description="Establishes the HTTP listener connection on all interfaces at port 8081."></http:listener-connection>
+    </http:listener-config>
+    <db:config doc:id="a51dfa6d-79d0-49b3-bcb7-c13e9a2d52f9" doc:name="Database Config" name="Docker_Oracle_Normal" doc:description="Configures the Oracle database connection to the Docker-hosted FREEPDB1 service.">
+        <db:oracle-connection host="localhost" password="MuleSoftPass123" serviceName="FREEPDB1" user="normal" doc:description="Connects to the Oracle FREEPDB1 database on localhost using the normal user credentials."></db:oracle-connection>
+    </db:config>
+    <flow name="create-case-flow" doc:description="Handles COVID case creation via POST to v1.0/cases, stores payload and sets HTTP response status.">
+        <http:listener allowedMethods="POST" config-ref="HTTP_Listener_config_HLS" doc:id="e0e7f490-999d-4109-a50c-34900de0218f" doc:name="Listener" path="v1.0/cases" doc:description="Listens for POST requests on v1.0/cases to create a new COVID case record.">
+            <http:response reasonPhrase="#[vars.reasonPhrase]" statusCode="#[vars.statusCode]" doc:description="Constructs the HTTP response with dynamic status code and a personalized confirmation message.">
+                <http:body><![CDATA[#["Thank you $(vars.casePayload.firstName), your " ++ vars.casePayload.source ++ " case has successfully been submitted."]]]></http:body>
+            </http:response>
+        </http:listener>
+        <set-variable doc:id="e4cf509b-9c4d-4f4b-8d3b-f7d12fff7c08" doc:name="Set Variable" mimeType="application/json" value="#[payload]" variableName="casePayload" doc:description="Stores the raw incoming request payload as the casePayload variable in JSON format."></set-variable>
+        <logger doc:id="55bbdc83-bde0-4440-abc8-6382e4397860" doc:name="Logger payload Phone" level="INFO" message="#[payload.phone]" doc:description="Logs the phone number from the incoming request payload for audit purposes."></logger>
+        <set-variable doc:id="9a0ad059-e201-433d-a294-1be1f630fb80" doc:name="Set userPhone Variable" value="#[payload.phone]" variableName="userPhone" doc:description="Extracts and stores the phone number from the payload as the userPhone variable."></set-variable>
+        <logger doc:id="fb5b4787-da3c-4282-ab8e-514e9758819d" doc:name="Logger userPhone variable" level="INFO" message="#[vars.userPhone]" doc:description="Logs the userPhone variable value to verify correct extraction from the payload."></logger>
+        <set-payload doc:id="175523e6-dacf-4ff6-8614-61891cc7f1bb" doc:name="Set Payload" value="#[payload]" doc:description="Resets the message payload to the current payload value, preserving the original request data."></set-payload>
+        <set-variable doc:id="1a43c124-9a14-4eaf-9c4b-b514147c041d" doc:name="Set Status Code Variable" value="200" variableName="statusCode" doc:description="Sets the HTTP response status code to 200 to indicate successful case creation."></set-variable>
+        <set-variable doc:id="09e76bbb-11a8-424c-8e2c-47dfe8aad496" doc:name="Set ReasonPhrase Variable" value="#[&quot;Okie Dokie&quot;]" variableName="reasonPhrase" doc:description="Sets the HTTP response reason phrase to 'Okie Dokie' for the success response."></set-variable>
+    </flow>
+</mule>

@@ -1,0 +1,72 @@
+{
+  "basicConstraints": 92,
+  "criticalExtensionOIDs": [
+    "arcu",
+    "eget"
+  ],
+  "extendedKeyUsage": [
+    "ipsum",
+    "venenatis"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "a"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Alysha",
+      "type": 12
+    }
+  ],
+  "issuerDN": {
+    "commonName": "sit",
+    "name": "Bryon"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Cary"
+  },
+  "keyUsage": [
+    true,
+    true
+  ],
+  "name": "Adrian",
+  "nonCriticalExtensionOIDs": [
+    "lorem",
+    "a"
+  ],
+  "notAfter": "2025-10-12",
+  "notBefore": "2023-05-16",
+  "publicKey": {
+    "algorithm": "eget",
+    "modulus": 31,
+    "params": 61,
+    "publicKey": "sodales"
+  },
+  "serialNumber": 25,
+  "serialNumberObject": {
+    "serialNumber": 12
+  },
+  "sigAlgName": "tincidunt",
+  "sigAlgOID": "at",
+  "subjectAlternativeNames": [
+    {
+      "name": "Alica",
+      "type": 0
+    }
+  ],
+  "subjectDN": {
+    "commonName": "Lorem",
+    "name": "Adelaida"
+  },
+  "subjectX500Principal": {
+    "name": "Carlos"
+  },
+  "type": "sit",
+  "version": 2
+}

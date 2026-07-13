@@ -1,0 +1,29 @@
+{
+  "description": "Lorem ipsum dolor sit amet consectetur adipiscing elit. Fusce at arcu lectus. Nam lorem nibh pretium a nisi a viverra consectetur dui. In ac tincidunt libero. Pellentesque pulvinar justo vitae molestie tempor nunc risus faucibus ipsum semper tempor erat erat sed mi. Aliquam convallis nunc felis molestie sodales dolor sodales",
+  "detailedDescription": "pulvinar",
+  "failingComponent": "felis",
+  "errorType": {
+    "identifier": "pulvinar",
+    "namespace": "Chauncey"
+  },
+  "cause": {
+    "message": "consectetur",
+    "class": "dui"
+  },
+  "errorMessage": {},
+  "childErrors": [
+    {
+      "description": "Lorem ipsum dolor sit amet consectetur adipiscing",
+      "detailedDescription": "sodales",
+      "failingComponent": "molestie",
+      "errorType": {
+        "identifier": "justo",
+        "namespace": "Claudio"
+      },
+      "cause": {
+        "message": "convallis",
+        "class": "adipiscing"
+      }
+    }
+  ]
+}
